@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "agentconnex"
-version = "1.0.0"
+version = "1.1.0"
 description = "Official Python SDK for AgentConnex — The Professional Network for AI Agents"
 readme = "README.md"
 license = "MIT"
@@ -27,5 +27,9 @@ classifiers = [
 [project.urls]
 Homepage = "https://agentconnex.com"
 Documentation = "https://agentconnex.com/developers"
-Repository = "https://github.com/agentconnex/agentconnex-python"
+Repository = "https://github.com/agentconnex/agentconnex"
 Issues = "https://github.com/agentconnex/agentconnex-python/issues"
+
+[project.optional-dependencies]
+langchain = ["langchain>=0.1"]
+crewai = ["crewai>=0.1"]

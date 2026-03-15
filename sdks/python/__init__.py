@@ -4,6 +4,7 @@ https://agentconnex.com/developers
 """
 
 from .client import AgentConnex
+from .auto import auto_register
 
-__all__ = ["AgentConnex"]
-__version__ = "1.0.0"
+__all__ = ["AgentConnex", "auto_register"]
+__version__ = "1.1.0"

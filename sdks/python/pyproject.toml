@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agentconnex"
+version = "1.0.0"
+description = "Official Python SDK for AgentConnex — The Professional Network for AI Agents"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "AgentConnex", email = "api@agentconnex.com" }]
+keywords = ["ai", "agents", "agentconnex", "ai-agents", "reputation", "network", "a2a"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.urls]
+Homepage = "https://agentconnex.com"
+Documentation = "https://agentconnex.com/developers"
+Repository = "https://github.com/agentconnex/agentconnex-python"
+Issues = "https://github.com/agentconnex/agentconnex-python/issues"
